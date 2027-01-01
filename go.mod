@@ -1,10 +1,10 @@
 module github.com/Servicewall/arda
 
-go 1.24.0
+go 1.25.0
 
 require (
 	go.etcd.io/etcd/client/v3 v3.5.18
-	golang.org/x/text v0.32.0
+	golang.org/x/text v0.39.0
 	google.golang.org/grpc v1.79.3
 )
 
